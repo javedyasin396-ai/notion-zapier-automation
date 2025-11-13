@@ -1,0 +1,4 @@
+1. Created a Notion database.
+2. Connected Notion to Zapier.
+3. Set up email trigger.
+4. Tested successfully.
